@@ -9,11 +9,11 @@
     "start": "node node_modules/tsx/dist/cli.mjs index.ts"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.1",
-    "tsx": "^4.23.15"
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "tsx": "^4.23.16"
   },
   "devDependencies": {
-    "@types/node": "^26.6.5",
-    "typescript": "^7.0.2"
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
   }
 }
